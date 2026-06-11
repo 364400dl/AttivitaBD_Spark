@@ -1,7 +1,7 @@
 Attività Big Data Analytics - Drudi Lorenzo
 
 Contenuto del repository:
-- AttivitaBD_DrudiLorenzo.ipynb: il notebook con l'intera analisi;
+- AttivitaBD_Spark.ipynb: il notebook con l'intera analisi;
 - README.txt: questo file.
 
 Dati:
@@ -29,6 +29,6 @@ Installazione ed esecuzione:
 4. Aprire il notebook sull'ambiente preferito;
 5. Installare le librerie Python:
  - nel terminal del proprio ambiente: digitare "pip install pyspark==4.1.2 pandas matplotlib" e premere invio;
-6. Nella cella 2 del notebook, modificare il percorso della variabile JAVA_HOME con quello della propria installazione di Java 17
+6. Nella cella 2 del notebook, modificare il percorso della variabile JAVA_HOME con quello della propria installazione di Java 17,
  - le variabili PYSPARK_PYTHON e PYSPARK_DRIVER_PYTHON usano automaticamente l'interprete dell'ambiente in uso e non vanno modificate;
 7. Eseguire le celle in ordine, dall'alto verso il basso.
